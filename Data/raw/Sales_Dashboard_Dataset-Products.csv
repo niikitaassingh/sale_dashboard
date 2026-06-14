@@ -1,0 +1,26 @@
+ProductID,ProductName,Category,UnitPrice
+PROD001,Laptop,Electronics,75957
+PROD002,Mobile,Electronics,51411
+PROD003,Headphones,Electronics,47004
+PROD004,Monitor,Electronics,23268
+PROD005,Keyboard,Electronics,23581
+PROD006,Chair,Furniture,31505
+PROD007,Table,Furniture,78162
+PROD008,Sofa,Furniture,42181
+PROD009,Bed,Furniture,47526
+PROD010,Cupboard,Furniture,78037
+PROD011,Shirt,Clothing,4197
+PROD012,Jeans,Clothing,46595
+PROD013,Jacket,Clothing,74903
+PROD014,T-Shirt,Clothing,74373
+PROD015,Kurta,Clothing,19125
+PROD016,Rice,Groceries,74307
+PROD017,Oil,Groceries,25172
+PROD018,Sugar,Groceries,65017
+PROD019,Tea,Groceries,71557
+PROD020,Coffee,Groceries,41008
+PROD021,Bat,Sports,23510
+PROD022,Football,Sports,64782
+PROD023,Cricket Kit,Sports,5475
+PROD024,Tennis Racket,Sports,12330
+PROD025,Shoes,Sports,7862
