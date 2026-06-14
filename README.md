@@ -23,20 +23,6 @@ This project analyzes sales performance using:
 - Python
 - Excel
 
-## Dashboard Preview
-
-### Dashboard Overview
-
-![Dashboard](images/dashboard_overview.png)
-
-### Sales Trend
-
-![Trend](images/sales_trend.png)
-
-### Top Products
-
-![Products](images/top_products.png)
-
 ## Project Structure
 
 ```text
